@@ -1,0 +1,5 @@
+Age Group,Period,Slope,R-Squared
+18-24,Pre-pandemic,5.37,0.019
+18-24,Post-pandemic,-157.06,0.976
+35-44,Pre-pandemic,11.61,0.582
+35-44,Post-pandemic,-3.46,0.052

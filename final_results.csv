@@ -1,0 +1,3 @@
+Age Group,Pre-pandemic Mean,Post-pandemic Mean,Percent Change,Pre-pandemic Slope,Post-pandemic Slope,Change in Slope,P-Value,R-Squared
+18-24,775.34,911.94,17.62,5.37,-157.06,-162.43,0.0008,0.934
+35-44,140.9,242.44,72.07,11.61,-3.46,-15.07,0.1922,0.896
