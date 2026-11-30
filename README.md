@@ -56,6 +56,8 @@ November 2026
 
 - Florida Department of Health. (n.d.). *FL Health CHARTS: Sexually Transmitted Diseases Data Viewer*. https://www.flhealthcharts.gov/ChartsDashboards/rdPage.aspx?rdReport=STD.Dataviewer
 
+- Impact of covid-19 on stis | STI statistics | CDC. CDC. (2024, November 12). https://www.cdc.gov/sti-statistics/about/impact-of-covid-19.html 
+
 ## Troubleshooting
 
 - If a required package is missing, run:
