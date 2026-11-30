@@ -47,3 +47,19 @@ Eric Reid
 University of South Florida
 HSC 4933 – Python for Health Analytics
 November 2026
+
+## References
+
+- Cleveland Clinic. (2024). *Gonorrhea*. https://my.clevelandclinic.org/health/diseases/4217-gonorrhea#additional-common-questions
+
+- Sentís, A., et al. (2021). The impact of the COVID-19 pandemic on sexually transmitted infections surveillance data: Incidence drop or artefact? *BMC Public Health, 21*, 1637. https://pmc.ncbi.nlm.nih.gov/articles/PMC8423330/
+
+- Florida Department of Health. (n.d.). *FL Health CHARTS: Sexually Transmitted Diseases Data Viewer*. https://www.flhealthcharts.gov/ChartsDashboards/rdPage.aspx?rdReport=STD.Dataviewer
+
+## Troubleshooting
+
+- If a required package is missing, run:
+  `pip install pandas numpy matplotlib statsmodels openpyxl`
+- Ensure both original Excel datasets are located in the same directory as main.py.
+- Close each graph window to allow the script to continue running.
+- Verify that the dataset filenames match those specified in the script.
