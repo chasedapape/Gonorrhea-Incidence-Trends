@@ -2,6 +2,15 @@
 # HSC 4933 Final Project
 # November 2026
 # Gonorrhea Incidence Trends in Hillsborough County
+# Script: main.py
+# Contact: reid333@usf.edu
+# Description: Analyzes reported incidence trends among
+# adults aged 18 - 24 and 35 - 44 in Hillsborough County
+# from 2015 - 2025 using descriptive stats, linear
+# regression and segmented regression
+
+
+
 
 
 # Import libraries
